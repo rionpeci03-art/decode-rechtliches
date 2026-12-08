@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DECODE · Erkenne jede Masche. Antworte in Sekunden.</title>
+<meta name="description" content="DECODE entschlüsselt, was hinter einer Nachricht steckt, und schreibt dir die passende Antwort, direkt über deinem Chat. Für iPhone. Einmal zahlen, kein Abo.">
+<meta name="theme-color" content="#0d0d0e">
+<meta property="og:title" content="DECODE · Erkenne jede Masche.">
+<meta property="og:description" content="Nachricht kopieren, zweimal aufs iPhone tippen, und du siehst, welche Masche dahintersteckt, plus zwei Antworten zum Abschicken.">
+<meta property="og:image" content="https://rionpeci03-art.github.io/decode-rechtliches/kaufen/img/cover-anleitung.jpg">
+
+<!-- ======================================================================
+     ✏️  BESTELL-LINKS: NUR HIER ÄNDERN
+     Ist ein Link leer (""), zeigt die Seite bei dem Paket „Bald verfügbar“.
+     ====================================================================== -->
+<script>
+const LINKS = {
+  basis:    "https://www.checkout-ds24.com/product/786073",
+  komplett: ""
+};
+</script>
+<!-- ===================== AB HIER NICHTS MEHR ÄNDERN ==================== -->
+
+<style>
+  @font-face { font-family:"Inter"; font-weight:100 900; font-display:swap; src:url(fonts/inter.woff2) format("woff2"); }
+  @font-face { font-family:"Oswald"; font-weight:200 700; font-display:swap; src:url(fonts/oswald.woff2) format("woff2"); }
+  :root { --red:#e3262d; --red2:#ff4b51; --bg:#0d0d0e; --card:#161618; --line:#2a2a2d; --text:#ece9e4; --muted:#a29e98; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 "Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  img { max-width:100%; height:auto; display:block; }
+  a { color:var(--red2); }
+  .wrap { max-width:760px; margin:0 auto; padding:0 22px; }
+  .display, h1, h2 { font-family:"Oswald","Arial Narrow",Impact,sans-serif; font-weight:700; text-transform:uppercase; line-height:1.02; letter-spacing:.005em; }
+  .brand { font:500 13px/1 "Oswald",sans-serif; letter-spacing:.34em; color:var(--muted); text-transform:uppercase; }
+
+  /* Hero */
+  .hero { position:relative; overflow:hidden; padding:40px 0 0; background:radial-gradient(120% 70% at 70% 100%, #1d1d20 0%, var(--bg) 70%); }
+  .hero .wrap { position:relative; z-index:1; }
+  .hero h1 { font-size:clamp(52px,14vw,92px); margin:26px 0 0; }
+  .hero h1 span { color:var(--red); }
+  .bar { width:64px; height:5px; background:var(--red); margin:22px 0; }
+  .lead { font-size:19px; max-width:520px; margin:0; }
+  .hero .ctaRow { margin:28px 0 0; display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+  .hero .face { width:min(380px,78%); margin:18px auto 0; -webkit-mask-image:linear-gradient(#000 70%,transparent); mask-image:linear-gradient(#000 70%,transparent); }
+
+  .btn { display:inline-block; background:var(--red); color:#fff; text-decoration:none; font:700 17px/1 "Oswald",sans-serif; letter-spacing:.08em; text-transform:uppercase;
+         padding:18px 26px; border-radius:12px; box-shadow:0 8px 24px rgba(227,38,45,.28); text-align:center; }
+  .btn:active { transform:translateY(1px); }
+  .btn.ghost { background:transparent; border:1.5px solid var(--line); box-shadow:none; color:var(--text); }
+  .btn.off { background:#2a2a2d; color:var(--muted); box-shadow:none; pointer-events:none; }
+  .note { color:var(--muted); font-size:14px; }
+
+  section { padding:64px 0 0; }
+  h2 { font-size:clamp(34px,8.5vw,48px); margin:0; }
+  h2 span { color:var(--red); }
+  h2 + .bar { margin:16px 0 24px; }
+  .quotes { font-size:20px; font-style:italic; color:var(--muted); margin:0 0 18px; }
+  .big { font-size:20px; font-weight:600; }
+
+  .steps { list-style:none; padding:0; margin:24px 0 0; display:grid; gap:12px; }
+  .steps li { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px 16px 66px; position:relative; }
+  .steps li::before { content:attr(data-n); position:absolute; left:18px; top:14px; width:34px; height:34px; border-radius:50%; background:var(--red); color:#fff;
+                      font:700 18px/34px "Oswald",sans-serif; text-align:center; }
+
+  .modes { display:grid; gap:18px; margin-top:26px; align-items:start; }
+  .mode { background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden; }
+  .mode .txt { padding:18px 20px 6px; }
+  .mode .tag { font:600 13px/1 "Oswald",sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--red2); }
+  .mode h3 { font:700 24px/1.1 "Oswald",sans-serif; text-transform:uppercase; margin:8px 0 6px; }
+  .mode p { margin:0 0 12px; color:var(--muted); }
+  .mode img { width:100%; max-height:440px; object-fit:cover; object-position:top; border-top:1px solid var(--line); }
+  .cap { font-size:13px; color:var(--muted); margin-top:10px; }
+
+  .packs { display:grid; gap:18px; margin-top:26px; }
+  .pack { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:24px 22px; position:relative; }
+  .pack.best { border-color:var(--red); box-shadow:0 0 0 1px var(--red) inset; }
+  .badge { position:absolute; top:-13px; left:22px; background:var(--red); color:#fff; font:700 12px/1 "Oswald",sans-serif; letter-spacing:.16em; text-transform:uppercase; padding:7px 12px; border-radius:999px; }
+  .pack .name { font:700 28px/1 "Oswald",sans-serif; text-transform:uppercase; }
+  .price { font:700 46px/1 "Oswald",sans-serif; margin:14px 0 2px; }
+  .price small { font:400 15px/1 "Inter",sans-serif; color:var(--muted); margin-left:6px; }
+  .pack ul { list-style:none; padding:0; margin:18px 0 22px; }
+  .pack li { padding:7px 0 7px 30px; position:relative; border-top:1px solid var(--line); }
+  .pack li::before { content:"✓"; position:absolute; left:4px; color:var(--red2); font-weight:700; }
+  .pack .btn { display:block; }
+  .pack .covers { display:flex; gap:10px; margin-top:18px; }
+  .pack .covers img { width:86px; border-radius:6px; border:1px solid var(--line); }
+
+  .need { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:6px 20px; }
+  .need p { margin:12px 0; }
+
+  details { border-top:1px solid var(--line); padding:4px 0; }
+  details:last-of-type { border-bottom:1px solid var(--line); }
+  summary { cursor:pointer; list-style:none; padding:14px 34px 14px 0; font-weight:600; position:relative; }
+  summary::-webkit-details-marker { display:none; }
+  summary::after { content:"+"; position:absolute; right:4px; top:10px; font:400 26px/1 "Inter",sans-serif; color:var(--red2); }
+  details[open] summary::after { content:"–"; }
+  details p { margin:0 0 16px; color:var(--muted); }
+
+  .final { text-align:center; padding:70px 0 10px; }
+  .final h2 { margin-bottom:22px; }
+
+  footer { margin-top:64px; padding:26px 0 calc(40px + env(safe-area-inset-bottom)); border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  footer nav { display:flex; flex-wrap:wrap; gap:8px 18px; margin-bottom:14px; }
+  footer nav a { color:var(--text); font-weight:600; text-decoration:none; }
+  footer p { margin:0 0 10px; }
+
+  @media (min-width:720px) {
+    .packs { grid-template-columns:1fr 1fr; }
+    .modes { grid-template-columns:1fr 1fr 1fr; }
+    .mode img { max-height:520px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ================================ HERO ================================ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">DECODE · für iPhone</div>
+    <h1>Erkenne<br>jede <span>Masche.</span></h1>
+    <div class="bar"></div>
+    <p class="lead">DECODE entschlüsselt, was hinter einer Nachricht steckt, und schreibt dir die passende Antwort, direkt über deinem Chat.</p>
+    <div class="ctaRow">
+      <a class="btn" href="#pakete">Jetzt holen · ab 30 €</a>
+      <span class="note">Einmal zahlen. Kein Abo.</span>
+    </div>
+    <img class="face" src="img/schopenhauer.webp" width="640" height="818" alt="Arthur Schopenhauer, Philosoph und Autor von „Die Kunst, Recht zu behalten“">
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- =============================== PROBLEM ============================== -->
+<section>
+  <p class="quotes">„Du hast eh nie Zeit für mich.“ „Typisch du.“ „Mit dir kann man ja nicht reden.“</p>
+  <p>Solche Nachrichten sind keine Fragen. Sie sind <strong>Köder</strong>. Sie sollen dich wütend machen oder dir ein schlechtes Gewissen einreden. Wer wütend antwortet, hat schon verloren. Das wusste Arthur Schopenhauer schon vor fast 200 Jahren.</p>
+  <p class="big">Das Problem: Die richtige Antwort fällt dir meistens erst drei Stunden später ein.</p>
+</section>
+
+<!-- ================================ SO GEHT'S =========================== -->
+<section>
+  <h2>In dem Moment <span>da</span>, in dem du es brauchst</h2>
+  <div class="bar"></div>
+  <ol class="steps">
+    <li data-n="1"><strong>Nachricht kopieren.</strong><br><span class="note">In WhatsApp, Instagram, Snapchat oder jeder anderen App.</span></li>
+    <li data-n="2"><strong>Zweimal auf die Rückseite deines iPhones tippen.</strong></li>
+    <li data-n="3"><strong>In Sekunden siehst du, welche Masche dahintersteckt</strong>, was die Person eigentlich will, und zwei Antworten zum Abschicken: eine ruhige und eine bestimmte.</li>
+  </ol>
+  <p>Du verlässt den Chat dabei nicht. Und wenn gar nichts dahintersteckt, sagt dir DECODE das auch ehrlich.</p>
+</section>
+
+<!-- ================================ MODI ================================ -->
+<section>
+  <h2>Drei <span>Modi</span></h2>
+  <div class="bar"></div>
+  <div class="modes">
+    <div class="mode">
+      <div class="txt">
+        <div class="tag">2× tippen</div>
+        <h3>Der Coach</h3>
+        <p>Was läuft, welcher Trick, was die Person will, und zwei Antworten.</p>
+      </div>
+      <img src="img/coach.jpg" width="640" height="834" loading="lazy" alt="Beispiel-Antwort des Coach-Modus auf dem iPhone">
+    </div>
+    <div class="mode">
+      <div class="txt">
+        <div class="tag">3× tippen</div>
+        <h3>Überzeugen</h3>
+        <p>Sag, was du erreichen willst, und bekomm Nachrichten, die dich deinem Ziel näher bringen.</p>
+      </div>
+      <img src="img/ueberzeugen.jpg" width="640" height="862" loading="lazy" alt="Beispiel-Antwort des Modus Überzeugen auf dem iPhone">
+    </div>
+    <div class="mode">
+      <div class="txt">
+        <div class="tag">3× tippen</div>
+        <h3>Streit gewinnen</h3>
+        <p>Findet die Schwachstelle im Argument und gibt dir zwei Konter, nach Schopenhauers <em>Die Kunst, Recht zu behalten</em>.</p>
+      </div>
+      <img src="img/streit.jpg" width="640" height="855" loading="lazy" alt="Beispiel-Antwort des Modus Streit gewinnen auf dem iPhone">
+    </div>
+  </div>
+  <p class="cap">Echte Beispiele. Die Antworten erzeugt eine KI und fallen jedes Mal etwas anders aus. Du entscheidest selbst, was du abschickst.</p>
+</section>
+
+<!-- ================================ PAKETE ============================== -->
+<section id="pakete">
+  <h2>Wähl dein <span>Paket</span></h2>
+  <div class="bar"></div>
+  <div class="packs">
+    <div class="pack">
+      <div class="name">Basis</div>
+      <div class="price">30 €<small>einmalig, inkl. MwSt.</small></div>
+      <ul>
+        <li>Der Coach (2× tippen)</li>
+        <li>Durchsetzen mit „Überzeugen“ und „Streit gewinnen“ (3× tippen)</li>
+        <li>Schritt-für-Schritt-Anleitung als PDF (21 Seiten) mit allen Prompts</li>
+        <li>Einrichtung in ca. 10 Minuten</li>
+      </ul>
+      <a class="btn" data-buy="basis" href="#pakete">Basis holen · 30 €</a>
+      <div class="covers"><img src="img/cover-anleitung.jpg" width="640" height="906" loading="lazy" alt="Cover der DECODE-Anleitung"></div>
+    </div>
+    <div class="pack best">
+      <div class="badge">Empfehlung</div>
+      <div class="name">Komplett</div>
+      <div class="price">50 €<small>einmalig, inkl. MwSt.</small></div>
+      <ul>
+        <li>Alles aus Basis</li>
+        <li>Das Training: 5 Module als PDF (34 Seiten)</li>
+        <li>Die 15 häufigsten Tricks und ihre Konter, die 7 psychologischen Hebel, Manipulation in Beziehungen erkennen, Gespräche führen wie ein Verhandler</li>
+        <li>Übungen mit Lösungen</li>
+        <li>Dein Sparringspartner: Claude spielt dein Gegenüber und gibt dir nach jeder Antwort eine Note</li>
+        <li>12 Trainings-Szenarien und ein 7-Tage-Plan</li>
+      </ul>
+      <a class="btn" data-buy="komplett" href="#pakete">Komplett holen · 50 €</a>
+      <div class="covers">
+        <img src="img/cover-anleitung.jpg" width="640" height="906" loading="lazy" alt="Cover der DECODE-Anleitung">
+        <img src="img/cover-training.jpg" width="640" height="906" loading="lazy" alt="Cover des DECODE-Trainings">
+      </div>
+    </div>
+  </div>
+  <p class="note" style="margin-top:18px">Sofort zum Download nach dem Kauf. Bezahlung sicher über Digistore24.</p>
+</section>
+
+<!-- ============================= WAS DU BRAUCHST ======================== -->
+<section>
+  <h2>Was du <span>brauchst</span></h2>
+  <div class="bar"></div>
+  <div class="need">
+    <p>📱 <strong>iPhone</strong> mit iOS 18 oder neuer</p>
+    <p>🤖 Die kostenlose <strong>Claude-App</strong> von Anthropic und ein Claude-Konto. Ein kostenloses Konto reicht.</p>
+    <p class="note">Die Anfragen laufen über dein eigenes Claude-Konto und zählen zu dessen Nutzungslimit.</p>
+  </div>
+</section>
+
+<!-- ================================= FAQ ================================ -->
+<section>
+  <h2>Fragen</h2>
+  <div class="bar"></div>
+  <details><summary>Funktioniert das auch auf Android?</summary>
+    <p>Nein, nur auf dem iPhone. DECODE nutzt die Kurzbefehle-App von Apple.</p></details>
+  <details><summary>Kostet das danach noch etwas?</summary>
+    <p>Von uns nicht. Du zahlst einmal. DECODE nutzt dein eigenes Claude-Konto. Ein kostenloses Konto reicht. Wie viele Anfragen du damit pro Tag stellen kannst, legt Anthropic fest. Wer DECODE sehr oft nutzt, kann bei Anthropic ein Abo abschließen, nötig ist das aber nicht.</p></details>
+  <details><summary>Ist das eine App?</summary>
+    <p>Nein. Du bekommst eine Anleitung, mit der du zwei Kurzbefehle auf deinem iPhone einrichtest. Alles Nötige steht Schritt für Schritt drin, inklusive der Texte zum Kopieren.</p></details>
+  <details><summary>Sieht die andere Person, dass ich DECODE benutze?</summary>
+    <p>Nein. Du kopierst nur die Nachricht. Bei Snapchat ist Kopieren außerdem besser als ein Screenshot, denn Screenshots werden gemeldet.</p></details>
+  <details><summary>Wer sieht meine Nachrichten?</summary>
+    <p>Was du kopierst, geht über die Claude-App an Anthropic, den Anbieter von Claude, und zwar über dein eigenes Konto. Wir als Verkäufer sehen nichts davon.</p></details>
+  <details><summary>Schreibt DECODE auch Lügen oder Drohungen?</summary>
+    <p>Nein. DECODE hilft dir, dich zu wehren und dich durchzusetzen, mit Mitteln, die wirken, aber ohne Lügen, Drohungen, Beleidigungen oder Gaslighting.</p></details>
+  <details><summary>Kann ich das Geld zurückbekommen?</summary>
+    <p>Du bekommst die Dateien sofort nach dem Kauf. Deshalb bestätigst du beim Kauf, dass dein Widerrufsrecht mit dem Download erlischt. Schau dir vorher in Ruhe an, was drin ist und was du brauchst.</p></details>
+  <details><summary>Ich habe eine andere Frage.</summary>
+    <p>Schreib an <a href="mailto:decode.support.de@gmail.com">decode.support.de@gmail.com</a>.</p></details>
+</section>
+
+<section class="final">
+  <h2>Nie wieder <span>sprachlos.</span></h2>
+  <a class="btn" href="#pakete">Paket wählen</a>
+  <p class="note" style="margin-top:14px">Einmal zahlen. Kein Abo.</p>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav>
+      <a href="../#impressum">Impressum</a>
+      <a href="../#datenschutz">Datenschutz</a>
+      <a href="../#lizenz">Lizenzbedingungen</a>
+      <a href="mailto:decode.support.de@gmail.com">Kontakt</a>
+    </nav>
+    <p>Digitales Produkt zum Download. Verkauf und Zahlungsabwicklung über die Digistore24 GmbH als Wiederverkäufer. Für den Kauf gelten deren AGB und Widerrufsbelehrung, die im Bestellformular verlinkt sind. Es gelten außerdem die <a href="../#lizenz">Lizenzbedingungen</a>.</p>
+    <p>Kein offizielles Produkt von Anthropic oder Apple. Claude ist eine Marke von Anthropic PBC. iPhone und Kurzbefehle sind Marken von Apple Inc. Die Antworten erzeugt eine KI. Du entscheidest selbst, was du abschickst. Keine psychologische, medizinische oder rechtliche Beratung.</p>
+    <p>© 2026 DECODE</p>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll("[data-buy]").forEach(function (a) {
+    var url = LINKS[a.getAttribute("data-buy")];
+    if (url) { a.href = url; }
+    else { a.textContent = "Bald verfügbar"; a.classList.add("off"); a.removeAttribute("href"); }
+  });
+</script>
+</body>
+</html>

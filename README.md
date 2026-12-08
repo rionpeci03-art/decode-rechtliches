@@ -1,5 +1,4 @@
-# DECODE · Rechtliches
+# DECODE
 
-Impressum, Datenschutzerklärung und Lizenzbedingungen für DECODE.
-
-Die Seite ist eine einzige Datei: `index.html`. Persönliche Angaben stehen ganz oben im Block **DEINE DATEN**.
+- `index.html`: Impressum, Datenschutzerklärung und Lizenzbedingungen. Persönliche Angaben stehen ganz oben im Block **DEINE DATEN**.
+- `kaufen/index.html`: Produktseite. Die Bestell-Links stehen ganz oben im Block **BESTELL-LINKS**.
